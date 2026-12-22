@@ -163,6 +163,13 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
+        {/* Recognitions */}
+        <div className="pb-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold text-slate-300">
+          <span>Startup India (DPIIT Recognized)</span>
+          <span className="hidden sm:inline text-slate-600">•</span>
+          <span>MSME Approved (Micro)</span>
+        </div>
+
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <p>© 2018 - 2026 SRV Technology. All rights reserved.</p>
