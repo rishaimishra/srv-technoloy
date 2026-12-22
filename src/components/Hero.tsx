@@ -69,7 +69,8 @@ export const Hero: React.FC<HeroProps> = ({ onRequestQuote, onViewPortfolio }) =
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-xs font-caps font-bold text-slate-600">
-            <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-blue-600" /> ISO & SOC2 Certified</span>
+            <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-blue-600" /> Startup India (DPIIT Recognized)</span>
+            <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-blue-600" /> MSME Approved (Micro)</span>
             <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-blue-600" /> 100% IP NDA Protected</span>
             <span className="flex items-center gap-1.5"><Zap className="w-4 h-4 text-blue-600" /> 99.9% Uptime SLA</span>
           </div>
